@@ -20,4 +20,6 @@ class CreateCategoria extends CreateRecord
     {
         return 'Categoria creada exitosamente';
     }
+
+    
 }

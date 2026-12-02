@@ -22,7 +22,7 @@ class EditCategoria extends EditRecord
 
     protected function getHeaderActions(): array
     {
-        return [
+        return [        
             DeleteAction::make()
                 ->hidden(fn ($record) => $record->ideas()->withTrashed()->exists()),
         ]; 

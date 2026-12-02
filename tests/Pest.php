@@ -29,6 +29,10 @@ pest()->extend(TestCase::class)
 |
 */
 
+pest()->extend(TestCase::class)
+ ->in('Feature', 'Browser');
+
+
 expect()->extend('toBeOne', function () {
     return $this->toBe(1);
 });
